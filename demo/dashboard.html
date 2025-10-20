@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirCanvas Dashboard - Main Control Panel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .header {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .main-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            height: calc(100vh - 120px);
+        }
+
+        .sidebar {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .sidebar h3 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+
+        .nav-menu {
+            list-style: none;
+        }
+
+        .nav-menu li {
+            margin-bottom: 15px;
+        }
+
+        .nav-menu a {
+            display: block;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            text-decoration: none;
+            color: white;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .nav-menu a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(5px);
+        }
+
+        .content-area {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            overflow-y: auto;
+        }
+
+        .content-area h2 {
+            margin-bottom: 30px;
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: scale(1.05);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #4CAF50;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .chart-container {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .chart-placeholder {
+            height: 200px;
+            background: linear-gradient(45deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            border: 2px dashed rgba(255, 255, 255, 0.3);
+        }
+
+        .control-panel {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .control-panel h3 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            text-align: center;
+        }
+
+        .control-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .control-btn {
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .control-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.02);
+        }
+
+        .gesture-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .gesture-active {
+            color: #4CAF50;
+        }
+
+        .gesture-inactive {
+            color: #f44336;
+        }
+
+        .page-navigation {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .nav-btn {
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        @media (max-width: 1200px) {
+            .main-container {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="gesture-indicator" id="gestureIndicator">
+        <div>Gesture Control: <span class="gesture-inactive" id="gestureStatus">Inactive</span></div>
+    </div>
+
+    <div class="header">
+        <h1>🚀 AirCanvas Dashboard</h1>
+        <p>Gesture-Controlled Visualization Platform</p>
+    </div>
+
+    <div class="main-container">
+        <div class="sidebar">
+            <h3>📊 Navigation</h3>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html" class="nav-link" data-action="home">🏠 Dashboard</a></li>
+                <li><a href="page1.html" class="nav-link" data-action="analytics">📈 Analytics</a></li>
+                <li><a href="page2.html" class="nav-link" data-action="reports">📋 Reports</a></li>
+                <li><a href="#" class="nav-link" data-action="settings">⚙️ Settings</a></li>
+                <li><a href="#" class="nav-link" data-action="help">❓ Help</a></li>
+            </ul>
+        </div>
+
+        <div class="content-area">
+            <h2>📊 Real-time Analytics</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalUsers">1,234</div>
+                    <div class="stat-label">Total Users</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="activeSessions">567</div>
+                    <div class="stat-label">Active Sessions</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="revenue">$12.5K</div>
+                    <div class="stat-label">Revenue</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="conversion">3.2%</div>
+                    <div class="stat-label">Conversion Rate</div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3 style="margin-bottom: 15px;">📈 User Activity Chart</h3>
+                <div class="chart-placeholder">
+                    Interactive Chart Area<br>
+                    <small>Use gestures to interact with charts</small>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3 style="margin-bottom: 15px;">📊 Performance Metrics</h3>
+                <div class="chart-placeholder">
+                    Performance Dashboard<br>
+                    <small>Real-time monitoring data</small>
+                </div>
+            </div>
+
+            <div class="page-navigation">
+                <a href="page1.html" class="nav-btn prev-page" data-action="prev">← Previous</a>
+                <a href="page2.html" class="nav-btn next-page" data-action="next">Next →</a>
+            </div>
+        </div>
+
+        <div class="control-panel">
+            <h3>🎮 Gesture Controls</h3>
+            <div class="control-buttons">
+                <button class="control-btn" data-action="toggle-menu">📱 Toggle Menu</button>
+                <button class="control-btn" data-action="zoom-chart">🔍 Zoom Chart</button>
+                <button class="control-btn" data-action="reset-chart">🔄 Reset View</button>
+                <button class="control-btn" data-action="fullscreen">⛶ Fullscreen</button>
+                <button class="control-btn" data-action="export">💾 Export Data</button>
+                <button class="control-btn" data-action="settings">⚙️ Settings</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Gesture control simulation
+        let gestureActive = false;
+        const gestureStatus = document.getElementById('gestureStatus');
+        const gestureIndicator = document.getElementById('gestureIndicator');
+
+        // Simulate gesture detection
+        function updateGestureStatus(active) {
+            gestureActive = active;
+            if (active) {
+                gestureStatus.textContent = 'Active';
+                gestureStatus.className = 'gesture-active';
+                gestureIndicator.style.background = 'rgba(76, 175, 80, 0.3)';
+            } else {
+                gestureStatus.textContent = 'Inactive';
+                gestureStatus.className = 'gesture-inactive';
+                gestureIndicator.style.background = 'rgba(244, 67, 54, 0.3)';
+            }
+        }
+
+        // Simulate random gesture activation
+        setInterval(() => {
+            if (Math.random() > 0.7) {
+                updateGestureStatus(true);
+                setTimeout(() => updateGestureStatus(false), 2000);
+            }
+        }, 5000);
+
+        // Add click handlers for demonstration
+        document.querySelectorAll('.nav-link, .control-btn, .nav-btn').forEach(element => {
+            element.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                const action = this.getAttribute('data-action');
+                console.log(`Gesture action: ${action}`);
+
+                // Prevent default only for non-navigation placeholders.
+                if (!href || href === '#') {
+                    e.preventDefault();
+                }
+                
+                // Visual feedback
+                this.style.background = 'rgba(76, 175, 80, 0.3)';
+                setTimeout(() => {
+                    this.style.background = '';
+                }, 300);
+
+                // Navigate if this element has a real href.
+                if (href && href !== '#') {
+                    window.location = href;
+                }
+            });
+        });
+
+        // Animate statistics
+        function animateNumber(elementId, targetValue, duration = 2000) {
+            const element = document.getElementById(elementId);
+            const startValue = parseInt(element.textContent.replace(/[^\d]/g, '')) || 0;
+            const increment = (targetValue - startValue) / (duration / 16);
+            let currentValue = startValue;
+
+            const timer = setInterval(() => {
+                currentValue += increment;
+                if ((increment > 0 && currentValue >= targetValue) || 
+                    (increment < 0 && currentValue <= targetValue)) {
+                    currentValue = targetValue;
+                    clearInterval(timer);
+                }
+                
+                if (elementId === 'totalUsers') {
+                    element.textContent = Math.floor(currentValue).toLocaleString();
+                } else if (elementId === 'activeSessions') {
+                    element.textContent = Math.floor(currentValue);
+                } else if (elementId === 'revenue') {
+                    element.textContent = '$' + (currentValue / 1000).toFixed(1) + 'K';
+                } else if (elementId === 'conversion') {
+                    element.textContent = currentValue.toFixed(1) + '%';
+                }
+            }, 16);
+        }
+
+        // Start animations on page load
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                animateNumber('totalUsers', 1234);
+                animateNumber('activeSessions', 567);
+                animateNumber('revenue', 12500);
+                animateNumber('conversion', 3.2);
+            }, 1000);
+        });
+
+        // Add keyboard shortcuts for testing
+        document.addEventListener('keydown', function(e) {
+            switch(e.key) {
+                case 'ArrowLeft':
+                    document.querySelector('.prev-page').click();
+                    break;
+                case 'ArrowRight':
+                    document.querySelector('.next-page').click();
+                    break;
+                case 'ArrowUp':
+                    window.scrollBy(0, -300);
+                    break;
+                case 'ArrowDown':
+                    window.scrollBy(0, 300);
+                    break;
+                case ' ':
+                    e.preventDefault();
+                    updateGestureStatus(!gestureActive);
+                    break;
+            }
+        });
+    </script>
+</body>
+</html>
