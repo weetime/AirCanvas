@@ -15,7 +15,7 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #8e44ad 0%, #3498db 100%);
             color: white;
-            overflow: hidden;
+            overflow-y: auto;
             height: 100vh;
         }
 
@@ -42,7 +42,7 @@
             grid-template-columns: 1fr 2fr 1fr;
             gap: 20px;
             padding: 20px;
-            height: calc(100vh - 120px);
+            min-height: calc(100vh - 120px);
         }
 
         .sidebar {
@@ -383,8 +383,80 @@
                 </div>
             </div>
 
+            <div class="report-grid">
+                <div class="report-card">
+                    <h3>📊 Financial Summary</h3>
+                    <div class="report-content">
+                        Financial Overview<br>
+                        <small>Revenue, expenses, and profit analysis</small>
+                    </div>
+                    <div class="report-actions">
+                        <button class="action-btn" data-action="view-details">View Details</button>
+                        <button class="action-btn" data-action="export">Export</button>
+                        <button class="action-btn" data-action="share">Share</button>
+                    </div>
+                </div>
+
+                <div class="report-card">
+                    <h3>📈 Growth Metrics</h3>
+                    <div class="report-content">
+                        Growth Analysis<br>
+                        <small>Quarterly and yearly growth trends</small>
+                    </div>
+                    <div class="report-actions">
+                        <button class="action-btn" data-action="view-details">View Details</button>
+                        <button class="action-btn" data-action="export">Export</button>
+                        <button class="action-btn" data-action="share">Share</button>
+                    </div>
+                </div>
+
+                <div class="report-card">
+                    <h3>🎯 Performance KPIs</h3>
+                    <div class="report-content">
+                        KPI Dashboard<br>
+                        <small>Key performance indicators tracking</small>
+                    </div>
+                    <div class="report-actions">
+                        <button class="action-btn" data-action="view-details">View Details</button>
+                        <button class="action-btn" data-action="export">Export</button>
+                        <button class="action-btn" data-action="share">Share</button>
+                    </div>
+                </div>
+
+                <div class="report-card">
+                    <h3>📋 Compliance Report</h3>
+                    <div class="report-content">
+                        Compliance Status<br>
+                        <small>Regulatory compliance and audit results</small>
+                    </div>
+                    <div class="report-actions">
+                        <button class="action-btn" data-action="view-details">View Details</button>
+                        <button class="action-btn" data-action="export">Export</button>
+                        <button class="action-btn" data-action="share">Share</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="kpi-section">
+                <h3 style="margin-bottom: 20px; text-align: center;">Additional Metrics</h3>
+                <div class="kpi-grid">
+                    <div class="kpi-item">
+                        <div class="kpi-value" id="efficiency">94.2%</div>
+                        <div class="kpi-label">System Efficiency</div>
+                    </div>
+                    <div class="kpi-item">
+                        <div class="kpi-value" id="uptime">99.8%</div>
+                        <div class="kpi-label">Uptime</div>
+                    </div>
+                    <div class="kpi-item">
+                        <div class="kpi-value" id="satisfaction">4.7/5</div>
+                        <div class="kpi-label">User Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+
             <div class="page-navigation">
-                <a href="page1.html" class="nav-btn prev-page" data-action="prev">← Analytics</a>
+                <a href="page1.html" class="nav-btn prev-page" data-action="prev">← Page1</a>
                 <a href="dashboard.html" class="nav-btn next-page" data-action="next">Dashboard →</a>
             </div>
         </div>

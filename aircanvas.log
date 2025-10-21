@@ -1,1544 +1,491 @@
-2025-10-20 20:30:12,167 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 20:30:12,173 - __main__ - INFO - Hand detector initialized
-2025-10-20 20:30:12,173 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 20:30:12,510 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 20:30:13,774 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 20:30:13,774 - __main__ - INFO - Browser controller initialized
-2025-10-20 20:30:13,774 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 20:30:13,775 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 20:30:13,884 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 20:30:15,727 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 20:30:18,809 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:19,810 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:20,812 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:28,063 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:29,064 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:30,065 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:31,067 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:32,068 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:33,069 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:34,071 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:35,072 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:36,073 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:37,075 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:38,076 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:39,077 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:40,078 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:41,079 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:42,081 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:43,082 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:44,084 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:45,085 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:46,086 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:47,087 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:48,089 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:49,090 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:50,091 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:51,093 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:52,094 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:53,095 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:54,097 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:55,098 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:56,099 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:57,100 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:58,102 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:30:59,102 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:31:00,104 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:31:01,105 - __main__ - WARNING - Failed to read frame from camera
-2025-10-20 20:31:01,567 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 20:31:01,568 - __main__ - INFO - Cleaning up resources...
-2025-10-20 20:31:01,578 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x14faf79a0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/ca3b050fded0f61c5b70a11c276e28e8
-2025-10-20 20:31:01,579 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x14fb20e50>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/ca3b050fded0f61c5b70a11c276e28e8
-2025-10-20 20:31:01,579 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x14fb20820>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/ca3b050fded0f61c5b70a11c276e28e8
-2025-10-20 20:31:01,582 - browser.controller - INFO - Browser controller closed
-2025-10-20 20:31:01,585 - __main__ - INFO - Cleanup completed
-2025-10-20 20:34:34,786 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 20:34:34,796 - __main__ - INFO - Hand detector initialized
-2025-10-20 20:34:34,796 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 20:34:35,075 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 20:34:36,194 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 20:34:36,194 - __main__ - INFO - Browser controller initialized
-2025-10-20 20:34:36,195 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 20:34:36,195 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 20:34:36,270 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 20:34:37,926 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 20:34:43,713 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:34:43,814 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:34:43,814 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:34:43,815 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:34:44,747 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:34:44,848 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:34:44,848 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:34:44,848 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:34:45,747 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:34:45,848 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:34:45,848 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:34:45,848 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:34:48,213 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:34:48,562 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:34:48,562 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:34:49,215 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:34:49,316 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:34:49,317 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:34:49,317 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:34:50,913 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:34:51,252 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:34:51,252 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:34:51,946 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:34:52,046 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:34:52,046 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:34:52,046 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:34:52,952 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:34:53,278 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:34:53,278 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:34:53,982 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:35:04,700 - browser.controller - ERROR - Failed to click element a[href='/']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000102e535f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000102e4b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001029715ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x00000001029b8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001029fa458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x00000001029ad178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000102e1733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000102e1a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000102df7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000102e1b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000102de952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000102e3abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000102e3ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000102e4b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:35:04,700 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:35:05,703 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:35:06,046 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:35:06,046 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:35:18,727 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:35:18,830 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:35:18,830 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:35:19,744 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:35:19,844 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:35:19,844 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:35:19,844 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:35:20,745 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:35:31,477 - browser.controller - ERROR - Failed to click element a[href='/']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000102e535f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000102e4b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001029715ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x00000001029b8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001029fa458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x00000001029ad178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000102e1733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000102e1a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000102df7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000102e1b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000102de952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000102e3abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000102e3ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000102e4b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:35:31,477 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:35:32,868 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:35:33,200 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:35:33,201 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:35:33,884 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:35:33,984 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:35:33,984 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:35:33,984 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:35:36,257 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:35:36,360 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:35:36,360 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:35:37,287 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:35:37,387 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:35:37,387 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:35:37,387 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:35:40,416 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:35:40,518 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:35:40,519 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:35:41,450 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:35:52,171 - browser.controller - ERROR - Failed to click element .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000102e535f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000102e4b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001029715ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x00000001029b8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001029fa458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x00000001029ad178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000102e1733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000102e1a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000102df7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000102e1b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000102de952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000102e3abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000102e3ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000102e4b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:35:52,172 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:35:56,936 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:35:57,039 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:35:57,039 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:35:57,955 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:35:58,058 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:35:58,058 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:35:58,957 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:35:59,057 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:35:59,057 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:35:59,057 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:35:59,991 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:36:10,727 - browser.controller - ERROR - Failed to click element a[href='/']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000102e535f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000102e4b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001029715ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x00000001029b8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001029fa458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x00000001029ad178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000102e1733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000102e1a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000102df7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000102e1b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000102de952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000102e3abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000102e3ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000102e4b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:36:10,727 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:37:18,627 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 20:37:18,627 - __main__ - INFO - Cleaning up resources...
-2025-10-20 20:37:18,638 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1662f6e60>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3ae37bae42dddd3d33a05c59f71d767d
-2025-10-20 20:37:18,638 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1663e05e0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3ae37bae42dddd3d33a05c59f71d767d
-2025-10-20 20:37:18,639 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1663e05b0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/3ae37bae42dddd3d33a05c59f71d767d
-2025-10-20 20:37:18,650 - browser.controller - INFO - Browser controller closed
-2025-10-20 20:37:18,652 - __main__ - INFO - Cleanup completed
-2025-10-20 20:40:10,788 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 20:40:10,798 - __main__ - INFO - Hand detector initialized
-2025-10-20 20:40:10,798 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 20:40:11,071 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 20:40:12,212 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 20:40:12,212 - __main__ - INFO - Browser controller initialized
-2025-10-20 20:40:12,212 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 20:40:12,212 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 20:40:12,244 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 20:40:13,761 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 20:40:16,260 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:40:26,969 - browser.controller - ERROR - Failed to click element .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000100f735f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000100f6b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x0000000100a915ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000100ad8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x0000000100b1a458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x0000000100acd178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000100f3733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000100f3a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000100f17dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000100f3b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000100f0952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000100f5abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000100f5ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000100f6b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:40:26,969 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:40:27,738 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:40:27,841 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:40:27,841 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:40:28,762 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:40:28,863 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:40:28,863 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:40:28,863 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:40:31,694 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:40:32,036 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:40:32,036 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:40:32,726 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:40:32,828 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:40:32,828 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:40:32,828 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:40:35,626 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:40:35,957 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:40:35,958 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:40:37,674 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:40:38,006 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:40:38,006 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:41:03,692 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:41:04,029 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:41:04,029 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:41:04,709 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:41:15,438 - browser.controller - ERROR - Failed to click element .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000100f735f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000100f6b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x0000000100a915ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000100ad8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x0000000100b1a458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x0000000100acd178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000100f3733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000100f3a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000100f17dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000100f3b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000100f0952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000100f5abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000100f5ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000100f6b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:41:15,438 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:41:15,584 - __main__ - INFO - Processing gesture: point
-2025-10-20 20:41:26,346 - browser.controller - ERROR - Failed to click element a[href='/dashboard']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000100f735f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000100f6b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x0000000100a915ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000100ad8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x0000000100b1a458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x0000000100acd178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000100f3733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000100f3a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000100f17dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000100f3b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000100f0952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000100f5abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000100f5ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000100f6b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:41:26,346 - __main__ - WARNING - Failed to execute action for gesture: point
-2025-10-20 20:41:27,872 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:41:28,212 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:41:28,213 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:41:28,892 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:41:39,646 - browser.controller - ERROR - Failed to click element .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000100f735f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000100f6b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x0000000100a915ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000100ad8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x0000000100b1a458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x0000000100acd178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000100f3733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000100f3a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000100f17dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000100f3b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000100f0952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000100f5abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000100f5ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000100f6b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:41:39,647 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:42:04,896 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:42:04,999 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:42:04,999 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:42:18,645 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:42:18,989 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:18,989 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:42:19,662 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:19,762 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:19,762 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:19,762 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:21,782 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:42:22,115 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:22,115 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:42:23,529 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:42:23,863 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:23,863 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:42:24,551 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:24,651 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:24,651 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:24,651 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:25,583 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:42:25,918 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:25,918 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:42:26,586 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:26,687 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:26,687 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:26,687 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:28,274 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:42:28,377 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:42:28,377 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:42:29,789 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:42:29,892 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:42:29,892 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:42:30,825 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:30,926 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:30,926 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:30,926 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:31,865 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:42:42,583 - browser.controller - ERROR - Failed to click element .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000100f735f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000100f6b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x0000000100a915ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000100ad8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x0000000100b1a458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x0000000100acd178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000100f3733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000100f3a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000100f17dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000100f3b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000100f0952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000100f5abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000100f5ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000100f6b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:42:42,584 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:42:42,622 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:42,723 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:42,723 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:42,723 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:44,393 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:42:44,728 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:44,729 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:42:45,423 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:45,524 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:45,524 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:45,524 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:46,909 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:42:47,011 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:42:47,012 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:42:48,698 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:48,798 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:48,798 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:48,799 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:52,012 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:42:52,116 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:42:52,116 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:42:53,053 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:42:53,388 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:53,388 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:42:54,066 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:42:54,402 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:54,402 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:42:55,092 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:42:55,425 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:42:55,425 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:42:56,121 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:56,222 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:56,222 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:56,222 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:42:57,903 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:42:58,003 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:42:58,003 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:42:58,003 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:43:03,467 - __main__ - INFO - Processing gesture: fist
-2025-10-20 20:43:03,568 - browser.controller - INFO - Gesture actions paused
-2025-10-20 20:43:03,568 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 20:43:03,568 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 20:43:05,844 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:43:05,845 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:43:05,845 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:43:06,969 - __main__ - INFO - Processing gesture: fist
-2025-10-20 20:43:06,969 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:43:06,969 - __main__ - WARNING - Failed to execute action for gesture: fist
-2025-10-20 20:43:08,699 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:43:08,699 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:43:08,699 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:43:10,212 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:43:10,212 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:43:10,212 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:43:11,250 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:43:11,250 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:43:11,250 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:43:12,288 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:43:12,288 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:43:12,289 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 20:43:13,326 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:43:13,326 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:43:13,326 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:43:19,652 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 20:43:19,652 - __main__ - INFO - Cleaning up resources...
-2025-10-20 20:43:19,713 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x15c203d90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/d736b0a8ea5d8200cf0360246b32a8c6
-2025-10-20 20:43:19,713 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x15c287d60>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/d736b0a8ea5d8200cf0360246b32a8c6
-2025-10-20 20:43:19,714 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x15c2842b0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/d736b0a8ea5d8200cf0360246b32a8c6
-2025-10-20 20:43:19,717 - browser.controller - INFO - Browser controller closed
-2025-10-20 20:43:19,719 - __main__ - INFO - Cleanup completed
-2025-10-20 20:47:26,884 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 20:47:26,890 - __main__ - INFO - Hand detector initialized
-2025-10-20 20:47:26,890 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 20:47:27,128 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 20:47:28,185 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 20:47:28,186 - __main__ - INFO - Browser controller initialized
-2025-10-20 20:47:28,186 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 20:47:28,186 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 20:47:28,217 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/page1.html
-2025-10-20 20:47:29,721 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 20:47:32,018 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:47:32,118 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:47:32,118 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:47:32,118 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:47:34,420 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:47:34,523 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:47:34,523 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:47:36,134 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:47:36,142 - browser.controller - INFO - Successfully executed action: ActionType.NAVIGATE_URL
-2025-10-20 20:47:36,142 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:47:37,363 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:47:37,466 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:47:37,466 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:47:38,386 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:47:38,487 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:47:38,487 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:47:38,487 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:47:39,704 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:47:39,808 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:47:39,808 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:47:40,722 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:47:40,822 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:47:40,823 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:47:40,823 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:47:41,756 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:47:41,856 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:47:41,856 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:47:41,857 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:47:42,923 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:47:42,930 - browser.controller - INFO - Successfully executed action: ActionType.NAVIGATE_URL
-2025-10-20 20:47:42,930 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:47:43,927 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:47:44,029 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:47:44,029 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:47:44,029 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:47:45,540 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:47:45,643 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:47:45,643 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:47:46,562 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:47:46,663 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:47:46,663 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:47:46,663 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:47:47,593 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:47:47,594 - browser.controller - INFO - Successfully executed action: ActionType.NOOP
-2025-10-20 20:47:47,594 - __main__ - INFO - Successfully executed action for gesture: click
-2025-10-20 20:47:49,261 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:47:59,997 - browser.controller - ERROR - Failed to click element a[href='/']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000102fef5f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000102fe752c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x0000000102b0d5ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000102b54fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x0000000102b96458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x0000000102b49178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000102fb333c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000102fb6918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x0000000102f93dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000102fb7200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x0000000102f8552c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000102fd6bec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000102fd6d70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000102fe7178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:47:59,998 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:48:16,359 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 20:48:16,359 - __main__ - INFO - Cleaning up resources...
-2025-10-20 20:48:16,414 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x144522ef0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/54316c78e59aa40515716c8477e76e71
-2025-10-20 20:48:16,415 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1445a7310>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/54316c78e59aa40515716c8477e76e71
-2025-10-20 20:48:16,415 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x144523520>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/54316c78e59aa40515716c8477e76e71
-2025-10-20 20:48:16,418 - browser.controller - INFO - Browser controller closed
-2025-10-20 20:48:16,420 - __main__ - INFO - Cleanup completed
-2025-10-20 20:55:56,512 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 20:55:56,520 - __main__ - INFO - Hand detector initialized
-2025-10-20 20:55:56,520 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 20:55:56,770 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 20:55:57,887 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 20:55:57,887 - __main__ - INFO - Browser controller initialized
-2025-10-20 20:55:57,887 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 20:55:57,887 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 20:55:57,972 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 20:55:59,475 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 20:56:01,915 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:56:02,268 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:56:02,268 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:56:02,916 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:56:03,017 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:56:03,017 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:56:03,017 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:56:04,786 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:56:15,529 - browser.controller - ERROR - Failed to click element .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000104a435f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000104a3b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001045615ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x00000001045a8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001045ea458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x000000010459d178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000104a0733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000104a0a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x00000001049e7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000104a0b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x00000001049d952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000104a2abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000104a2ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000104a3b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:56:15,530 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:56:17,398 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:56:17,732 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:56:17,732 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:56:18,416 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:56:18,518 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:56:18,518 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:56:18,518 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:56:25,588 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:56:25,925 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:56:25,925 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:56:26,620 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:56:26,721 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:56:26,721 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:56:26,721 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:56:29,957 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:56:40,710 - browser.controller - ERROR - Failed to click element .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000104a435f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000104a3b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001045615ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x00000001045a8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001045ea458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x000000010459d178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000104a0733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000104a0a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x00000001049e7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000104a0b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x00000001049d952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000104a2abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000104a2ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000104a3b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:56:40,711 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:56:46,948 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:56:47,283 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:56:47,283 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:56:47,969 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:56:48,070 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:56:48,070 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:56:48,070 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:56:49,479 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:56:49,811 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:56:49,811 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:56:50,502 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:56:50,833 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:56:50,833 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:56:51,567 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:56:51,667 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:56:51,667 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:56:51,668 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:56:52,705 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:56:52,809 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:56:52,809 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:56:55,519 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:56:55,620 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:56:55,620 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:56:55,620 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:56:56,653 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:56:56,756 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:56:56,756 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:56:57,840 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:56:57,941 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:56:57,941 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:56:57,941 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:56:58,872 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:56:58,975 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:56:58,975 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:57:20,203 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:57:20,305 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:57:20,305 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:57:20,305 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:57:25,992 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:57:26,331 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:57:26,331 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 20:57:26,993 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:57:27,094 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:57:27,094 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:57:27,094 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:57:33,062 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:57:33,166 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 20:57:33,166 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 20:57:34,094 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:57:34,194 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 20:57:34,195 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 20:57:34,195 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 20:57:42,834 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:57:43,168 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:57:43,168 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:57:49,518 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:57:49,850 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 20:57:49,850 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 20:57:50,605 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:58:01,338 - browser.controller - ERROR - Failed to click element a[href='/']: Message: 
-Stacktrace:
-0   chromedriver                        0x0000000104a435f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x0000000104a3b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001045615ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x00000001045a8fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001045ea458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x000000010459d178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x0000000104a0733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x0000000104a0a918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x00000001049e7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x0000000104a0b200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x00000001049d952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x0000000104a2abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x0000000104a2ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x0000000104a3b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 20:58:01,339 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:58:01,383 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:58:01,486 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 20:58:01,486 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 20:58:02,417 - __main__ - INFO - Processing gesture: fist
-2025-10-20 20:58:02,518 - browser.controller - INFO - Gesture actions paused
-2025-10-20 20:58:02,518 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 20:58:02,518 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 20:58:04,814 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:58:04,815 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:04,815 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:58:05,815 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:58:05,816 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:05,816 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:58:06,819 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:58:06,819 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:06,819 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:58:07,852 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:58:07,852 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:07,852 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:58:10,719 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:58:10,719 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:10,719 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 20:58:13,637 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:58:13,637 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:13,637 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 20:58:14,655 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:58:14,656 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:14,656 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:58:15,890 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:58:15,890 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:15,890 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 20:58:17,054 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:58:17,054 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:17,054 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:58:18,493 - __main__ - INFO - Processing gesture: fist
-2025-10-20 20:58:18,493 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:18,493 - __main__ - WARNING - Failed to execute action for gesture: fist
-2025-10-20 20:58:19,561 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:58:19,561 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:19,561 - __main__ - WARNING - Failed to execute action for gesture: swipe_right
-2025-10-20 20:58:20,594 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 20:58:20,594 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:20,594 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 20:58:40,273 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:58:40,273 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:40,273 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 20:58:41,273 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:58:41,273 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:41,273 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:58:49,580 - __main__ - INFO - Processing gesture: two_finger_point
-2025-10-20 20:58:49,580 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:49,580 - __main__ - WARNING - Failed to execute action for gesture: two_finger_point
-2025-10-20 20:58:53,381 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:58:53,381 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:53,381 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:58:57,080 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 20:58:57,080 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:57,081 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 20:58:58,386 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:58:58,387 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:58:58,387 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:59:03,452 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:59:03,452 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:03,452 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:59:08,927 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:59:08,927 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:08,927 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 20:59:10,023 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:59:10,023 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:10,023 - __main__ - WARNING - Failed to execute action for gesture: swipe_right
-2025-10-20 20:59:14,094 - __main__ - INFO - Processing gesture: click
-2025-10-20 20:59:14,094 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:14,094 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 20:59:21,731 - __main__ - INFO - Processing gesture: two_finger_point
-2025-10-20 20:59:21,731 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:21,731 - __main__ - WARNING - Failed to execute action for gesture: two_finger_point
-2025-10-20 20:59:26,436 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:59:26,436 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:26,436 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:59:34,441 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:59:34,441 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:34,441 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 20:59:35,556 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:59:35,556 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:35,556 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 20:59:36,576 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:59:36,576 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:36,576 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:59:37,691 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:59:37,691 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:37,691 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:59:38,710 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:59:38,710 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:38,710 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 20:59:39,713 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 20:59:39,713 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:39,713 - __main__ - WARNING - Failed to execute action for gesture: swipe_right
-2025-10-20 20:59:40,824 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 20:59:40,824 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:40,824 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 20:59:41,884 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:59:41,884 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:41,884 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:59:42,898 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:59:42,898 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:42,898 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:59:43,914 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 20:59:43,914 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:43,914 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 20:59:45,281 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 20:59:45,281 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 20:59:45,281 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 21:00:04,279 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:00:04,280 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:04,280 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 21:00:10,820 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:00:10,820 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:10,820 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:00:11,840 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:00:11,840 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:11,840 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:00:12,925 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:00:12,925 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:12,926 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:00:15,723 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:00:15,724 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:15,724 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:00:17,092 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:00:17,092 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:17,092 - __main__ - WARNING - Failed to execute action for gesture: fist
-2025-10-20 21:00:18,210 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:00:18,210 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:18,210 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:00:19,216 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:00:19,216 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:19,216 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:00:20,361 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:00:20,361 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:20,361 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:00:21,380 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:00:21,380 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:21,380 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:00:22,682 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:00:22,682 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:22,682 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:00:23,714 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:00:23,715 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:23,715 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:00:24,715 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:00:24,716 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:24,716 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:00:26,349 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:00:26,349 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:26,349 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:00:27,350 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:00:27,350 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:27,350 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:00:29,055 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:00:29,055 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:29,055 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:00:30,090 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:00:30,090 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:30,090 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:00:31,222 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:00:31,222 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:31,222 - __main__ - WARNING - Failed to execute action for gesture: fist
-2025-10-20 21:00:32,587 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:00:32,588 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:32,588 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 21:00:35,157 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:00:35,158 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:35,158 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:00:36,991 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:00:36,991 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:36,991 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:00:38,228 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:00:38,228 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:38,228 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:00:39,327 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:00:39,327 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:39,327 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:00:40,340 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:00:40,340 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:00:40,340 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 21:01:32,960 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:01:32,961 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:01:32,961 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:01:33,984 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:01:33,984 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:01:33,984 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 21:01:35,020 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:01:35,020 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:01:35,020 - __main__ - WARNING - Failed to execute action for gesture: fist
-2025-10-20 21:01:36,523 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:01:36,523 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:01:36,523 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:01:37,544 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:01:37,544 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:01:37,544 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 21:01:38,546 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:01:38,546 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:01:38,546 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:01:39,547 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:01:39,547 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:01:39,547 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:01:42,349 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 21:01:42,349 - __main__ - INFO - Cleaning up resources...
-2025-10-20 21:01:42,387 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1685f2830>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/dd89cbf3a477e4dfa8753ff13b31df40
-2025-10-20 21:01:42,388 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x282002fb0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/dd89cbf3a477e4dfa8753ff13b31df40
-2025-10-20 21:01:42,388 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x2820003a0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/dd89cbf3a477e4dfa8753ff13b31df40
-2025-10-20 21:01:42,391 - browser.controller - INFO - Browser controller closed
-2025-10-20 21:01:42,393 - __main__ - INFO - Cleanup completed
-2025-10-20 21:07:00,645 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 21:07:00,653 - __main__ - INFO - Hand detector initialized
-2025-10-20 21:07:00,653 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 21:07:00,897 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 21:07:01,985 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 21:07:01,985 - __main__ - INFO - Browser controller initialized
-2025-10-20 21:07:01,985 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 21:07:01,985 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 21:07:02,080 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 21:07:03,578 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 21:07:06,262 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:07:06,365 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:07:06,365 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:07:07,294 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:07:07,395 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:07:07,395 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:07:07,395 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:07:08,300 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:07:08,400 - browser.controller - INFO - Gesture actions paused
-2025-10-20 21:07:08,400 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 21:07:08,400 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 21:07:09,300 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:07:09,300 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:07:09,300 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:07:10,349 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:07:10,349 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:07:10,349 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:07:11,367 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:07:11,367 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:07:11,367 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:07:13,334 - __main__ - INFO - Processing gesture: click
-2025-10-20 21:07:13,334 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:07:13,334 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 21:07:14,605 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:07:14,605 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:07:14,605 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:07:16,221 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:07:16,221 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:07:16,221 - __main__ - WARNING - Failed to execute action for gesture: swipe_right
-2025-10-20 21:07:17,237 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:07:17,237 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:07:17,237 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:07:24,483 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 21:07:24,483 - __main__ - INFO - Cleaning up resources...
-2025-10-20 21:07:24,541 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x154daa7a0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/a114baf55382a464027d58f1db163da1
-2025-10-20 21:07:24,542 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x154e111b0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/a114baf55382a464027d58f1db163da1
-2025-10-20 21:07:24,542 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x154e105e0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/a114baf55382a464027d58f1db163da1
-2025-10-20 21:07:24,545 - browser.controller - INFO - Browser controller closed
-2025-10-20 21:07:24,549 - __main__ - INFO - Cleanup completed
-2025-10-20 21:14:17,190 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 21:14:17,196 - __main__ - INFO - Hand detector initialized
-2025-10-20 21:14:17,196 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 21:14:17,431 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 21:14:18,525 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 21:14:18,526 - __main__ - INFO - Browser controller initialized
-2025-10-20 21:14:18,526 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 21:14:18,526 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 21:14:18,643 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 21:14:20,143 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 21:14:22,466 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:14:22,568 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:14:22,568 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:14:25,516 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:14:25,619 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:14:25,619 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:14:26,540 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:14:26,640 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:14:26,640 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:14:26,641 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:14:27,572 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:14:27,674 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:14:27,674 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:14:28,573 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:14:28,674 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:14:28,674 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:14:28,674 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:14:29,575 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:14:29,675 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:14:29,675 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:14:29,675 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:14:32,190 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:14:32,554 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:14:32,554 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:14:33,208 - __main__ - INFO - Processing gesture: click
-2025-10-20 21:14:43,970 - browser.controller - ERROR - Failed to click element .control-btn[data-action='toggle-menu'], .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x00000001046235f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x000000010461b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001041415ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000104188fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001041ca458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x000000010417d178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x00000001045e733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x00000001045ea918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x00000001045c7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x00000001045eb200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x00000001045b952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x000000010460abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x000000010460ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x000000010461b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 21:14:43,971 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 21:14:45,730 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:14:46,101 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:14:46,101 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:14:46,752 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:14:46,853 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:14:46,853 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:14:46,853 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:14:48,750 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:14:48,853 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:14:48,853 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:14:50,468 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:14:50,571 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:14:50,571 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:14:51,667 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:14:51,769 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:14:51,769 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:14:52,687 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:14:52,789 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:14:52,789 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:14:53,690 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:14:53,790 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:14:53,790 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:14:53,790 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:14:55,555 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:14:55,657 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:14:55,657 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:14:56,557 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:14:56,657 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:14:56,657 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:14:56,657 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:14:58,492 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:14:58,594 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:14:58,594 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:14:59,494 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:14:59,594 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:14:59,594 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:14:59,594 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:15:01,498 - __main__ - INFO - Processing gesture: click
-2025-10-20 21:15:12,243 - browser.controller - ERROR - Failed to click element .control-btn[data-action='toggle-menu'], .menu-toggle, .hamburger, [data-toggle='menu']: Message: 
-Stacktrace:
-0   chromedriver                        0x00000001046235f0 cxxbridge1$str$ptr + 2894960
-1   chromedriver                        0x000000010461b52c cxxbridge1$str$ptr + 2861996
-2   chromedriver                        0x00000001041415ec _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 74324
-3   chromedriver                        0x0000000104188fb4 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 367644
-4   chromedriver                        0x00000001041ca458 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 635072
-5   chromedriver                        0x000000010417d178 _RNvCs47EqcsrPRmA_7___rustc35___rust_no_alloc_shim_is_unstable_v2 + 318944
-6   chromedriver                        0x00000001045e733c cxxbridge1$str$ptr + 2648508
-7   chromedriver                        0x00000001045ea918 cxxbridge1$str$ptr + 2662296
-8   chromedriver                        0x00000001045c7dbc cxxbridge1$str$ptr + 2520124
-9   chromedriver                        0x00000001045eb200 cxxbridge1$str$ptr + 2664576
-10  chromedriver                        0x00000001045b952c cxxbridge1$str$ptr + 2460588
-11  chromedriver                        0x000000010460abec cxxbridge1$str$ptr + 2794092
-12  chromedriver                        0x000000010460ad70 cxxbridge1$str$ptr + 2794480
-13  chromedriver                        0x000000010461b178 cxxbridge1$str$ptr + 2861048
-14  libsystem_pthread.dylib             0x00000001996c7fa8 _pthread_start + 148
-15  libsystem_pthread.dylib             0x00000001996c2da0 thread_start + 8
-
-2025-10-20 21:15:12,244 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 21:15:12,284 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:15:12,387 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:15:12,387 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:15:13,316 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:15:13,418 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:15:13,418 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:15:14,367 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:14,467 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:15:14,467 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:15:14,467 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:15:15,390 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:15,490 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:15:15,490 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:15:15,490 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:15:16,428 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:15:16,532 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:15:16,532 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:15:17,467 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:15:17,569 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:15:17,569 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:15:19,037 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:19,137 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:15:19,137 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:15:19,137 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:15:21,231 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:15:21,829 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:15:21,829 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:15:22,268 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:22,369 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:15:22,369 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:15:22,369 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:15:31,179 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:15:31,450 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:15:31,450 - __main__ - INFO - Successfully executed action for gesture: thumbs_up
-2025-10-20 21:15:32,218 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:32,318 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:15:32,318 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:15:32,318 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:15:33,557 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:15:33,799 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:15:33,799 - __main__ - INFO - Successfully executed action for gesture: thumbs_up
-2025-10-20 21:15:34,640 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:34,741 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:15:34,741 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:15:34,741 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:15:38,743 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:15:38,984 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:15:38,984 - __main__ - INFO - Successfully executed action for gesture: thumbs_up
-2025-10-20 21:15:39,774 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:15:39,876 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:15:39,876 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:15:40,796 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:15:41,035 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:15:41,036 - __main__ - INFO - Successfully executed action for gesture: thumbs_up
-2025-10-20 21:15:43,090 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:15:43,191 - browser.controller - INFO - Gesture actions paused
-2025-10-20 21:15:43,191 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 21:15:43,191 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 21:15:44,127 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:44,128 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:44,128 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:15:45,210 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:15:45,210 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:45,210 - __main__ - WARNING - Failed to execute action for gesture: swipe_left
-2025-10-20 21:15:46,248 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:46,248 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:46,248 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:15:51,699 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:15:51,700 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:51,700 - __main__ - WARNING - Failed to execute action for gesture: fist
-2025-10-20 21:15:52,881 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:15:52,881 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:52,881 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:15:53,904 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:53,904 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:53,904 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:15:54,942 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:15:54,942 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:54,942 - __main__ - WARNING - Failed to execute action for gesture: swipe_up
-2025-10-20 21:15:56,168 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:15:56,168 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:56,168 - __main__ - WARNING - Failed to execute action for gesture: open_palm
-2025-10-20 21:15:57,192 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:15:57,192 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:57,192 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:15:58,232 - __main__ - INFO - Processing gesture: click
-2025-10-20 21:15:58,232 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:58,232 - __main__ - WARNING - Failed to execute action for gesture: click
-2025-10-20 21:15:59,529 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:15:59,529 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:15:59,529 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
-2025-10-20 21:16:00,825 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:16:00,826 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:16:00,826 - __main__ - WARNING - Failed to execute action for gesture: swipe_right
-2025-10-20 21:16:01,864 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:16:01,864 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:16:01,864 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:16:15,683 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 21:16:15,683 - __main__ - INFO - Cleaning up resources...
-2025-10-20 21:16:15,746 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x16bd27010>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/75dd0f1490ccfcb2f60417e280d1d70f
-2025-10-20 21:16:15,746 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x16bda3ac0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/75dd0f1490ccfcb2f60417e280d1d70f
-2025-10-20 21:16:15,747 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x16bda35e0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/75dd0f1490ccfcb2f60417e280d1d70f
-2025-10-20 21:16:15,749 - browser.controller - INFO - Browser controller closed
-2025-10-20 21:16:15,751 - __main__ - INFO - Cleanup completed
-2025-10-20 21:18:29,637 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 21:18:29,642 - __main__ - INFO - Hand detector initialized
-2025-10-20 21:18:29,642 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 21:18:29,884 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 21:18:31,007 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 21:18:31,007 - __main__ - INFO - Browser controller initialized
-2025-10-20 21:18:31,007 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 21:18:31,007 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 21:18:31,083 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 21:18:32,603 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 21:18:34,242 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:18:34,344 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:18:34,344 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:18:35,266 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:18:35,366 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:18:35,366 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:18:35,366 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:18:36,870 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:18:36,970 - browser.controller - INFO - Gesture actions paused
-2025-10-20 21:18:36,970 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 21:18:36,970 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 21:18:38,373 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:18:38,374 - __main__ - ERROR - Error in main loop: local variable 'action_config' referenced before assignment
-2025-10-20 21:18:38,374 - __main__ - INFO - Cleaning up resources...
-2025-10-20 21:18:38,499 - browser.controller - INFO - Browser controller closed
-2025-10-20 21:18:38,502 - __main__ - INFO - Cleanup completed
-2025-10-20 21:20:16,834 - __main__ - INFO - Initializing AirCanvas...
-2025-10-20 21:20:16,840 - __main__ - INFO - Hand detector initialized
-2025-10-20 21:20:16,840 - __main__ - INFO - Gesture recognizer initialized
-2025-10-20 21:20:17,067 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
-2025-10-20 21:20:18,159 - browser.controller - INFO - Browser controller initialized successfully
-2025-10-20 21:20:18,159 - __main__ - INFO - Browser controller initialized
-2025-10-20 21:20:18,159 - __main__ - INFO - Custom gesture mappings configured
-2025-10-20 21:20:18,159 - __main__ - INFO - AirCanvas initialization completed successfully
-2025-10-20 21:20:18,236 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
-2025-10-20 21:20:19,722 - __main__ - INFO - Starting AirCanvas main loop...
-2025-10-20 21:20:21,653 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:20:21,755 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:20:21,755 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:20:22,687 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:22,787 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:22,787 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:22,787 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:27,759 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:20:27,861 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:20:27,861 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:20:28,759 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:28,860 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:28,860 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:28,860 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:30,160 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:20:30,260 - browser.controller - INFO - Gesture actions paused
-2025-10-20 21:20:30,261 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 21:20:30,261 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 21:20:31,162 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:31,262 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:31,262 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:31,262 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:33,659 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:20:34,020 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:34,020 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:20:34,662 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:34,762 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:34,762 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:34,762 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:35,664 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:20:36,011 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:36,011 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:20:36,693 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:36,794 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:36,794 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:36,794 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:39,039 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:20:39,389 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:39,389 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:20:40,076 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:40,177 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:40,177 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:40,177 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:41,116 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:20:41,462 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:41,462 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:20:42,153 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:42,253 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:42,253 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:42,253 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:45,656 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:20:45,999 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:45,999 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:20:46,694 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:46,794 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:46,794 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:46,794 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:48,598 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:20:48,944 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:48,944 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:20:49,637 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:49,737 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:49,737 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:49,737 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:51,583 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:20:51,929 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:51,929 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:20:52,622 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:52,722 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:52,722 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:52,722 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:55,001 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:20:55,345 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:55,346 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:20:56,038 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:56,138 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:56,139 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:56,139 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:20:58,114 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:20:58,454 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:20:58,454 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:20:59,153 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:20:59,253 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:20:59,253 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:20:59,253 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:00,190 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:00,635 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:00,635 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:21:01,228 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:21:01,328 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:21:01,328 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:21:01,328 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:02,266 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:21:02,609 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:02,609 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:21:03,305 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:21:03,406 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:21:03,406 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:21:03,406 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:04,789 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:05,151 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:05,151 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:21:09,073 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:21:09,490 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:09,491 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:21:11,147 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:21:11,247 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:21:11,248 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:21:11,248 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:13,442 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:21:13,802 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:13,802 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:21:14,867 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:21:15,222 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:15,222 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:21:17,219 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:17,574 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:17,574 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:21:20,122 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:20,546 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:20,546 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:21:22,587 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:22,959 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:22,959 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:21:24,356 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:24,732 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:24,732 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:21:29,192 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:29,560 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:29,560 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:21:31,851 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:21:32,270 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:32,270 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:21:33,962 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:21:34,062 - browser.controller - INFO - Gesture actions paused
-2025-10-20 21:21:34,063 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 21:21:34,063 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 21:21:35,902 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:21:35,902 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:21:35,902 - __main__ - WARNING - Failed to execute action for gesture: swipe_right
-2025-10-20 21:21:37,891 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:21:37,891 - browser.controller - INFO - Gesture actions are paused
-2025-10-20 21:21:37,891 - __main__ - WARNING - Failed to execute action for gesture: swipe_down
-2025-10-20 21:21:38,905 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:21:39,005 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:21:39,005 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:21:39,005 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:39,984 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:21:40,084 - browser.controller - INFO - Gesture actions paused
-2025-10-20 21:21:40,084 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 21:21:40,084 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 21:21:41,018 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:21:41,118 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:21:41,119 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:21:41,119 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:42,358 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:21:42,459 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:21:42,459 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:21:42,459 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:43,756 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:21:43,858 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:21:43,858 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:21:44,778 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:21:44,880 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:21:44,880 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:21:45,782 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:21:45,882 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:21:45,882 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:21:45,882 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:21:46,812 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:21:46,915 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:21:46,916 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:21:50,486 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:21:50,834 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:50,834 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:21:54,598 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:21:54,938 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:21:54,938 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:22:01,505 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:22:01,863 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:01,863 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:22:05,311 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:22:05,413 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:22:05,414 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:22:07,058 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:22:07,457 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:07,457 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:22:08,078 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:08,178 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:08,178 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:08,179 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:09,424 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:22:09,774 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:09,774 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:22:10,442 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:10,542 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:10,542 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:10,542 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:11,480 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:22:11,583 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:22:11,583 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:22:12,481 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:12,581 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:12,581 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:12,581 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:13,646 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:22:14,017 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:14,017 - __main__ - INFO - Successfully executed action for gesture: thumbs_up
-2025-10-20 21:22:14,648 - __main__ - INFO - Processing gesture: click
-2025-10-20 21:22:14,883 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:14,883 - __main__ - INFO - Successfully executed action for gesture: click
-2025-10-20 21:22:17,952 - __main__ - INFO - Processing gesture: two_finger_point
-2025-10-20 21:22:18,531 - browser.controller - INFO - Successfully executed action: ActionType.ZOOM_IN
-2025-10-20 21:22:18,532 - __main__ - INFO - Successfully executed action for gesture: two_finger_point
-2025-10-20 21:22:18,954 - __main__ - INFO - Processing gesture: click
-2025-10-20 21:22:19,186 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:19,187 - __main__ - INFO - Successfully executed action for gesture: click
-2025-10-20 21:22:20,951 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:21,051 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:21,051 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:21,051 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:32,074 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:22:32,177 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:22:32,177 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:22:33,091 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:33,192 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:33,192 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:33,192 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:34,097 - __main__ - INFO - Processing gesture: fist
-2025-10-20 21:22:34,197 - browser.controller - INFO - Gesture actions paused
-2025-10-20 21:22:34,197 - browser.controller - INFO - Successfully executed action: ActionType.PAUSE
-2025-10-20 21:22:34,198 - __main__ - INFO - Successfully executed action for gesture: fist
-2025-10-20 21:22:35,128 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:35,229 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:35,229 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:35,229 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:36,130 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:36,230 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:36,230 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:36,230 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:37,131 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:22:37,481 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:37,481 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:22:38,143 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:38,243 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:38,243 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:38,243 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:39,152 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:22:39,498 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:39,498 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:22:40,192 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:40,292 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:40,292 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:40,292 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:41,229 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:41,330 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:41,331 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:41,331 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:42,326 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:22:42,692 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:42,693 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:22:43,349 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:43,449 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:43,449 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:43,449 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:44,389 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:22:44,492 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:22:44,492 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:22:45,426 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:45,526 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:45,526 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:45,526 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:46,464 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:46,564 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:46,564 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:46,564 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:47,501 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:22:47,601 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:22:47,602 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:22:47,602 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:22:48,771 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:22:49,119 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:49,119 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:22:50,974 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:22:51,076 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:22:51,076 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:22:52,347 - __main__ - INFO - Processing gesture: thumbs_up
-2025-10-20 21:22:52,594 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:22:52,594 - __main__ - INFO - Successfully executed action for gesture: thumbs_up
-2025-10-20 21:22:57,291 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:22:57,393 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:22:57,393 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:23:11,973 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:23:12,074 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:23:12,074 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:23:12,074 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:23:14,358 - __main__ - INFO - Processing gesture: swipe_right
-2025-10-20 21:23:14,709 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:23:14,709 - __main__ - INFO - Successfully executed action for gesture: swipe_right
-2025-10-20 21:23:15,382 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:23:15,482 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:23:15,482 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:23:15,482 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:23:19,982 - __main__ - INFO - Processing gesture: swipe_left
-2025-10-20 21:23:20,405 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
-2025-10-20 21:23:20,405 - __main__ - INFO - Successfully executed action for gesture: swipe_left
-2025-10-20 21:23:27,767 - __main__ - INFO - Processing gesture: swipe_up
-2025-10-20 21:23:27,869 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
-2025-10-20 21:23:27,869 - __main__ - INFO - Successfully executed action for gesture: swipe_up
-2025-10-20 21:23:28,770 - __main__ - INFO - Processing gesture: open_palm
-2025-10-20 21:23:28,870 - browser.controller - INFO - Gesture actions resumed
-2025-10-20 21:23:28,870 - browser.controller - INFO - Successfully executed action: ActionType.RESUME
-2025-10-20 21:23:28,870 - __main__ - INFO - Successfully executed action for gesture: open_palm
-2025-10-20 21:23:29,784 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:23:29,886 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:23:29,886 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:23:31,230 - __main__ - INFO - Processing gesture: swipe_down
-2025-10-20 21:23:31,333 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
-2025-10-20 21:23:31,333 - __main__ - INFO - Successfully executed action for gesture: swipe_down
-2025-10-20 21:23:34,767 - __main__ - INFO - Received keyboard interrupt
-2025-10-20 21:23:34,767 - __main__ - INFO - Cleaning up resources...
-2025-10-20 21:23:34,824 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x168420a60>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/44068937d8e25d4cf5a0d0f9c041d453
-2025-10-20 21:23:34,825 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1684e7370>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/44068937d8e25d4cf5a0d0f9c041d453
-2025-10-20 21:23:34,825 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x1684e6dd0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/44068937d8e25d4cf5a0d0f9c041d453
-2025-10-20 21:23:34,828 - browser.controller - INFO - Browser controller closed
-2025-10-20 21:23:34,831 - __main__ - INFO - Cleanup completed
+2025-10-21 19:58:35,906 - __main__ - INFO - Initializing AirCanvas...
+2025-10-21 19:58:35,911 - __main__ - INFO - Hand detector initialized
+2025-10-21 19:58:35,911 - __main__ - INFO - Gesture recognizer initialized
+2025-10-21 19:58:36,180 - selenium.webdriver.common.selenium_manager - WARNING - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json): error trying to connect: tls handshake eof
+2025-10-21 19:58:37,280 - browser.controller - INFO - Browser controller initialized successfully
+2025-10-21 19:58:37,280 - __main__ - INFO - Browser controller initialized
+2025-10-21 19:58:37,280 - __main__ - INFO - Custom gesture mappings configured
+2025-10-21 19:58:37,280 - __main__ - INFO - AirCanvas initialization completed successfully
+2025-10-21 19:58:37,312 - browser.controller - INFO - Navigated to: file:///Users/fangyong/agent/AirCanvas/demo/dashboard.html
+2025-10-21 19:58:38,846 - __main__ - INFO - Starting AirCanvas main loop...
+2025-10-21 19:58:40,455 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:40,479 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:40,479 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:40,581 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:40,605 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:40,605 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:40,719 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:40,743 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:40,743 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:40,849 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:40,849 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:40,849 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:41,349 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:58:41,461 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:58:41,461 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:58:41,618 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:41,643 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:41,643 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:41,747 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:41,747 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:41,747 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:43,383 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:43,407 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:43,407 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:43,589 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:58:43,720 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:58:43,721 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:58:43,846 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:43,846 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:43,846 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:45,042 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:45,066 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:45,066 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:45,179 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:58:45,271 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:58:45,271 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:58:45,409 - __main__ - INFO - Processing gesture: click
+2025-10-21 19:58:45,409 - browser.controller - WARNING - No action mapping found for gesture: click
+2025-10-21 19:58:45,409 - __main__ - WARNING - Failed to execute action for gesture: click
+2025-10-21 19:58:45,778 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:45,778 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:45,778 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:46,085 - __main__ - INFO - Processing gesture: click
+2025-10-21 19:58:46,085 - browser.controller - WARNING - No action mapping found for gesture: click
+2025-10-21 19:58:46,085 - __main__ - WARNING - Failed to execute action for gesture: click
+2025-10-21 19:58:46,185 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:46,186 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:46,186 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:46,979 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:58:47,089 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:58:47,089 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:58:47,179 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:47,179 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:47,179 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:47,312 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:47,335 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:47,335 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:47,482 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:47,482 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:47,482 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:48,321 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:58:48,479 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:58:48,479 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:58:48,548 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:48,571 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:48,571 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:48,680 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:48,703 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:48,703 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:48,782 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:48,805 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:48,805 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:48,916 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:48,916 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:48,916 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:49,453 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:49,477 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:49,477 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:49,583 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:49,583 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:49,583 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:49,714 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:49,737 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:49,737 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:49,846 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:49,846 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:49,846 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:50,651 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:50,674 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:50,674 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:50,782 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:50,806 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:50,806 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:50,918 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:50,918 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:50,918 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:51,082 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:51,106 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:51,106 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:51,218 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:51,241 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:51,241 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:51,348 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:51,348 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:51,348 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:52,154 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:52,179 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:52,179 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:52,284 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:52,308 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:52,308 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:52,413 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:52,413 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:52,413 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:52,515 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:52,538 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:52,539 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:52,682 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:52,682 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:52,682 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:53,087 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:53,110 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:53,110 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:54,470 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:54,494 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:54,495 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:54,765 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:54,789 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:54,789 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:54,884 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:54,908 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:54,908 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:54,985 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:55,009 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:55,009 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:55,115 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:58:55,281 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:58:55,281 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:58:55,385 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:55,385 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:55,385 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:57,488 - __main__ - INFO - Processing gesture: click
+2025-10-21 19:58:57,488 - browser.controller - WARNING - No action mapping found for gesture: click
+2025-10-21 19:58:57,488 - __main__ - WARNING - Failed to execute action for gesture: click
+2025-10-21 19:58:57,617 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:58:57,618 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:58:57,618 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:58:58,328 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:58,352 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:58,352 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:58,461 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:58,461 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:58,461 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:59,295 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:58:59,318 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:58:59,318 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:58:59,426 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:59,426 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:59,426 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:58:59,561 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:59,585 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:59,586 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:59,688 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:59,712 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:59,712 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:59,821 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:58:59,844 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:58:59,845 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:58:59,921 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:58:59,922 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:58:59,922 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:00,762 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:00,786 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:00,786 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:00,890 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:01,016 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:01,016 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:04,062 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:04,085 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:04,085 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:04,232 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:04,257 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:04,257 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:04,365 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:04,365 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:04,365 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:04,898 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:04,922 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:04,922 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:05,025 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:05,048 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:05,048 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:05,126 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:05,150 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:05,150 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:05,259 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:05,282 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:05,282 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:05,360 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:05,384 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:05,384 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:05,499 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:05,499 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:05,499 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:06,965 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:07,070 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:07,070 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:07,228 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:07,228 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:07,228 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:08,594 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:08,618 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:08,618 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:08,695 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:08,718 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:08,719 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:08,824 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:08,848 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:08,848 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:08,927 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:08,951 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:08,951 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:09,028 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:09,155 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:09,155 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:09,262 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:09,262 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:09,262 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:10,462 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:10,485 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:10,486 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:10,596 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:10,620 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:10,620 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:10,725 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:10,725 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:10,725 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:11,527 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:11,552 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:11,552 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:11,663 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:11,663 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:11,663 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:11,768 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:11,792 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:11,792 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:11,896 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:12,158 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:12,158 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:12,262 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:12,262 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:12,262 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:13,463 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:13,487 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:13,487 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:13,627 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:13,627 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:13,627 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:14,673 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:14,697 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:14,698 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:14,798 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:14,798 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:14,799 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:14,933 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:14,956 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:14,956 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:15,062 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:15,187 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:15,187 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:15,265 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:15,288 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:15,288 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:15,393 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:15,393 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:15,393 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:16,365 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:16,388 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:16,388 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:16,498 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:59:16,653 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:16,653 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:59:16,764 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:16,787 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:16,787 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:16,898 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:16,898 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:16,898 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:18,104 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:18,128 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:18,128 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:18,232 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:18,256 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:18,256 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:18,365 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:18,365 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:18,366 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:19,641 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:19,665 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:19,665 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:23,220 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:23,320 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:23,320 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:23,502 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:23,526 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:23,526 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:23,631 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:23,631 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:23,631 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:26,189 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:26,481 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:26,481 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:29,626 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:29,650 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:29,650 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:29,818 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:29,913 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:29,913 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:30,037 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:30,037 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:30,037 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:30,207 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:30,230 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:30,230 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:30,341 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:30,341 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:30,341 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:30,451 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:30,451 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:30,451 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:30,925 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:30,947 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:30,947 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:31,040 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:31,040 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:31,040 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:31,438 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:31,461 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:31,461 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:31,575 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:31,575 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:31,575 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:32,006 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:32,030 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:32,030 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:32,221 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:59:32,321 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:32,321 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:59:32,473 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:32,474 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:32,474 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:33,775 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:59:33,872 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:33,872 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:59:33,973 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:34,162 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:34,162 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:34,309 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:34,628 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:34,628 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:34,741 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:34,741 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:34,741 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:34,909 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:34,933 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:34,933 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:35,041 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:35,041 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:35,041 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:35,531 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:35,555 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:35,555 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:35,643 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:35,667 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:35,667 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:35,775 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:35,799 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:35,799 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:35,908 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:59:36,015 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:36,015 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:59:36,145 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:36,168 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:36,168 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:36,274 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:36,274 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:36,274 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:37,885 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:37,910 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:37,910 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:38,026 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:38,049 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:38,049 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:38,144 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:38,144 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:38,144 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:39,584 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:39,609 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:39,609 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:39,713 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:39,737 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:39,737 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:39,845 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:39,985 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:39,985 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:40,109 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:40,109 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:40,109 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:41,613 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:41,637 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:41,637 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:41,743 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:41,743 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:41,743 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:42,182 - __main__ - INFO - Processing gesture: thumbs_up
+2025-10-21 19:59:42,182 - browser.controller - WARNING - No action mapping found for gesture: thumbs_up
+2025-10-21 19:59:42,182 - __main__ - WARNING - Failed to execute action for gesture: thumbs_up
+2025-10-21 19:59:42,321 - __main__ - INFO - Processing gesture: click
+2025-10-21 19:59:42,321 - browser.controller - WARNING - No action mapping found for gesture: click
+2025-10-21 19:59:42,321 - __main__ - WARNING - Failed to execute action for gesture: click
+2025-10-21 19:59:43,086 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:43,376 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:43,376 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:43,480 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:43,481 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:43,481 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:43,656 - __main__ - INFO - Processing gesture: swipe_left
+2025-10-21 19:59:43,813 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:43,813 - __main__ - INFO - Successfully executed action for gesture: swipe_left
+2025-10-21 19:59:43,949 - __main__ - INFO - Processing gesture: fist
+2025-10-21 19:59:43,949 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 19:59:43,949 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 19:59:46,085 - __main__ - INFO - Processing gesture: swipe_right
+2025-10-21 19:59:46,197 - browser.controller - INFO - Successfully executed action: ActionType.CLICK
+2025-10-21 19:59:46,197 - __main__ - INFO - Successfully executed action for gesture: swipe_right
+2025-10-21 19:59:46,347 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:46,348 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:46,348 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:46,517 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:46,540 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:46,541 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:46,654 - __main__ - INFO - Processing gesture: open_palm
+2025-10-21 19:59:46,654 - browser.controller - WARNING - No action mapping found for gesture: open_palm
+2025-10-21 19:59:46,654 - __main__ - WARNING - Failed to execute action for gesture: open_palm
+2025-10-21 19:59:47,757 - __main__ - INFO - Processing gesture: click
+2025-10-21 19:59:47,757 - browser.controller - WARNING - No action mapping found for gesture: click
+2025-10-21 19:59:47,757 - __main__ - WARNING - Failed to execute action for gesture: click
+2025-10-21 19:59:47,889 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:47,913 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:47,913 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:48,019 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 19:59:48,043 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 19:59:48,043 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 19:59:48,218 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:48,242 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:48,242 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:48,352 - __main__ - INFO - Processing gesture: two_finger_point
+2025-10-21 19:59:48,352 - browser.controller - WARNING - No action mapping found for gesture: two_finger_point
+2025-10-21 19:59:48,352 - __main__ - WARNING - Failed to execute action for gesture: two_finger_point
+2025-10-21 19:59:49,392 - __main__ - INFO - Processing gesture: click
+2025-10-21 19:59:49,392 - browser.controller - WARNING - No action mapping found for gesture: click
+2025-10-21 19:59:49,392 - __main__ - WARNING - Failed to execute action for gesture: click
+2025-10-21 19:59:49,892 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:49,916 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:49,916 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 19:59:50,023 - __main__ - INFO - Processing gesture: swipe_down
+2025-10-21 19:59:50,047 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_DOWN
+2025-10-21 19:59:50,047 - __main__ - INFO - Successfully executed action for gesture: swipe_down
+2025-10-21 20:00:11,677 - __main__ - INFO - Processing gesture: swipe_up
+2025-10-21 20:00:11,700 - browser.controller - INFO - Successfully executed action: ActionType.SCROLL_UP
+2025-10-21 20:00:11,700 - __main__ - INFO - Successfully executed action for gesture: swipe_up
+2025-10-21 20:00:13,887 - __main__ - INFO - Processing gesture: fist
+2025-10-21 20:00:13,887 - browser.controller - WARNING - No action mapping found for gesture: fist
+2025-10-21 20:00:13,887 - __main__ - WARNING - Failed to execute action for gesture: fist
+2025-10-21 20:00:15,910 - __main__ - INFO - Received keyboard interrupt
+2025-10-21 20:00:15,910 - __main__ - INFO - Cleaning up resources...
+2025-10-21 20:00:15,971 - urllib3.connectionpool - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13fa0e320>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/5968cc600359346478f6b03a88aeddb3
+2025-10-21 20:00:15,972 - urllib3.connectionpool - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13f9f2b90>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/5968cc600359346478f6b03a88aeddb3
+2025-10-21 20:00:15,973 - urllib3.connectionpool - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x13f9f38e0>: Failed to establish a new connection: [Errno 61] Connection refused')': /session/5968cc600359346478f6b03a88aeddb3
+2025-10-21 20:00:15,975 - browser.controller - INFO - Browser controller closed
+2025-10-21 20:00:15,978 - __main__ - INFO - Cleanup completed

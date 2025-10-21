@@ -15,7 +15,7 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
-            overflow: hidden;
+            overflow-y: auto;
             height: 100vh;
         }
 
@@ -42,7 +42,7 @@
             grid-template-columns: 1fr 2fr 1fr;
             gap: 20px;
             padding: 20px;
-            height: calc(100vh - 120px);
+            min-height: calc(100vh - 120px);
         }
 
         .sidebar {
@@ -293,9 +293,41 @@
                 </div>
             </div>
 
+            <div class="chart-container">
+                <h3 style="margin-bottom: 15px;">📈 User Engagement</h3>
+                <div class="chart-placeholder">
+                    Engagement Analytics<br>
+                    <small>User interaction patterns and behavior</small>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3 style="margin-bottom: 15px;">🌐 Geographic Distribution</h3>
+                <div class="chart-placeholder">
+                    Global User Map<br>
+                    <small>Worldwide user distribution and activity</small>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3 style="margin-bottom: 15px;">📱 Device Analytics</h3>
+                <div class="chart-placeholder">
+                    Device Breakdown<br>
+                    <small>Mobile vs Desktop usage statistics</small>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3 style="margin-bottom: 15px;">⏰ Time-based Analysis</h3>
+                <div class="chart-placeholder">
+                    Temporal Patterns<br>
+                    <small>Peak usage hours and seasonal trends</small>
+                </div>
+            </div>
+
             <div class="page-navigation">
-                <a href="page1.html" class="nav-btn prev-page" data-action="prev">← Previous</a>
-                <a href="page2.html" class="nav-btn next-page" data-action="next">Next →</a>
+                <a href="page2.html" class="nav-btn prev-page" data-action="prev">← Page2</a>
+                <a href="page1.html" class="nav-btn next-page" data-action="next">Page1 →</a>
             </div>
         </div>
 

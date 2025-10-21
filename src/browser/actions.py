@@ -8,23 +8,10 @@ from dataclasses import dataclass
 
 
 class ActionType(Enum):
-    """Enumeration of supported browser actions."""
+    """Enumeration of supported browser actions - core functionality only."""
     CLICK = "click"
-    DOUBLE_CLICK = "double_click"
     SCROLL_UP = "scroll_up"
     SCROLL_DOWN = "scroll_down"
-    SCROLL_LEFT = "scroll_left"
-    SCROLL_RIGHT = "scroll_right"
-    NAVIGATE_BACK = "navigate_back"
-    NAVIGATE_FORWARD = "navigate_forward"
-    REFRESH = "refresh"
-    ZOOM_IN = "zoom_in"
-    ZOOM_OUT = "zoom_out"
-    SWITCH_TAB = "switch_tab"
-    CLOSE_TAB = "close_tab"
-    NEW_TAB = "new_tab"
-    PAUSE = "pause"
-    RESUME = "resume"
 
 
 @dataclass
@@ -46,113 +33,30 @@ class ActionRegistry:
         self._setup_default_actions()
     
     def _setup_default_actions(self):
-        """Setup default action configurations."""
+        """Setup default action configurations - only core gestures."""
         default_actions = {
-            # Navigation actions
-            "navigate_home": ActionConfig(
-                action_type=ActionType.CLICK,
-                target="a[href='dashboard.html']",
-                delay=0.2
-            ),
-            "navigate_dashboard": ActionConfig(
-                action_type=ActionType.CLICK,
-                target="a[href='dashboard.html']",
-                delay=0.2
-            ),
-            "navigate_analytics": ActionConfig(
-                action_type=ActionType.CLICK,
-                target="a[href='page1.html']",
-                delay=0.2
-            ),
-            
-            # Page navigation
+            # Core page navigation - reduced delays for better responsiveness
             "next_page": ActionConfig(
                 action_type=ActionType.CLICK,
-                target=".next-page, .page-next, [data-action='next']",
-                delay=0.3
+                target=".next-page, [data-action='next']",
+                delay=0.05  # Reduced delay
             ),
             "prev_page": ActionConfig(
                 action_type=ActionType.CLICK,
-                target=".prev-page, .page-prev, [data-action='prev']",
-                delay=0.3
+                target=".prev-page, [data-action='prev']",
+                delay=0.05  # Reduced delay
             ),
             
-            # Scrolling actions
+            # Core scrolling actions - reduced delays for better responsiveness
             "scroll_up": ActionConfig(
                 action_type=ActionType.SCROLL_UP,
-                parameters={"amount": 300},
-                delay=0.1
+                parameters={"amount": 500},
+                delay=0.02  # Minimal delay
             ),
             "scroll_down": ActionConfig(
                 action_type=ActionType.SCROLL_DOWN,
-                parameters={"amount": 300},
-                delay=0.1
-            ),
-            "scroll_left": ActionConfig(
-                action_type=ActionType.SCROLL_LEFT,
-                parameters={"amount": 300},
-                delay=0.1
-            ),
-            "scroll_right": ActionConfig(
-                action_type=ActionType.SCROLL_RIGHT,
-                parameters={"amount": 300},
-                delay=0.1
-            ),
-            
-            # Interactive elements
-            "toggle_menu": ActionConfig(
-                action_type=ActionType.CLICK,
-                target=".control-btn[data-action='toggle-menu'], .menu-toggle, .hamburger, [data-toggle='menu']",
-                delay=0.2
-            ),
-            "close_modal": ActionConfig(
-                action_type=ActionType.CLICK,
-                target=".modal-close, .close-btn, [data-dismiss='modal']",
-                delay=0.2
-            ),
-            "toggle_sidebar": ActionConfig(
-                action_type=ActionType.CLICK,
-                target=".sidebar-toggle, [data-toggle='sidebar']",
-                delay=0.2
-            ),
-            
-            # Chart interactions
-            "zoom_chart": ActionConfig(
-                action_type=ActionType.ZOOM_IN,
-                target=".chart-container",
-                delay=0.3
-            ),
-            "reset_chart": ActionConfig(
-                action_type=ActionType.CLICK,
-                target=".chart-reset, [data-action='reset-chart']",
-                delay=0.2
-            ),
-            
-            # Tab management
-            "switch_to_tab_1": ActionConfig(
-                action_type=ActionType.SWITCH_TAB,
-                parameters={"tab_index": 0},
-                delay=0.2
-            ),
-            "switch_to_tab_2": ActionConfig(
-                action_type=ActionType.SWITCH_TAB,
-                parameters={"tab_index": 1},
-                delay=0.2
-            ),
-            "switch_to_tab_3": ActionConfig(
-                action_type=ActionType.SWITCH_TAB,
-                parameters={"tab_index": 2},
-                delay=0.2
-            ),
-            
-            # Control actions
-            "pause_gestures": ActionConfig(
-                action_type=ActionType.PAUSE,
-                delay=0.1
-            ),
-            "resume_gestures": ActionConfig(
-                action_type=ActionType.RESUME,
-                delay=0.1
+                parameters={"amount": 500},
+                delay=0.02  # Minimal delay
             )
         }
         
@@ -220,24 +124,13 @@ class GestureActionMapper:
         self._setup_default_mappings()
     
     def _setup_default_mappings(self):
-        """Setup default gesture to action mappings."""
+        """Setup default gesture to action mappings - only core gestures."""
         default_mappings = {
-            # Pointing gestures
-            "point": "navigate_dashboard",
-            "click": "toggle_menu",
-            "two_finger_point": "zoom_chart",
-            
-            # Swipe gestures
-            "swipe_left": "next_page",
-            "swipe_right": "prev_page",
-            "swipe_up": "scroll_up",
-            "swipe_down": "scroll_down",
-            
-            # Hand gestures
-            "fist": "pause_gestures",
-            "open_palm": "resume_gestures",
-            "thumbs_up": "navigate_home",
-            "thumbs_down": "close_modal"
+            # Core swipe gestures only
+            "swipe_left": "next_page",      # 左滑：下一页
+            "swipe_right": "prev_page",     # 右滑：上一页
+            "swipe_up": "scroll_up",        # 上滑：向上滚动
+            "swipe_down": "scroll_down"     # 下滑：向下滚动
         }
         
         self.gesture_mappings.update(default_mappings)

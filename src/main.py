@@ -45,7 +45,7 @@ class AirCanvas:
         # State tracking
         self.is_running = False
         self.last_gesture_time = 0
-        self.gesture_cooldown = 1.0  # Minimum time between gestures
+        self.gesture_cooldown = 0.1  # Minimal cooldown for maximum responsiveness
         self.current_gesture = GestureType.NONE
         
         # Setup logging
@@ -78,20 +78,20 @@ class AirCanvas:
         try:
             self.logger.info("Initializing AirCanvas...")
             
-            # Initialize hand detector
+            # Initialize hand detector with optimized parameters
             self.hand_detector = HandDetector(
                 static_image_mode=False,
                 max_num_hands=1,
-                min_detection_confidence=0.7,
-                min_tracking_confidence=0.5
+                min_detection_confidence=0.6,  # Reduced for more sensitive detection
+                min_tracking_confidence=0.4   # Reduced for more sensitive tracking
             )
             self.logger.info("Hand detector initialized")
             
-            # Initialize gesture recognizer
+            # Initialize gesture recognizer with optimized parameters for better sensitivity
             self.gesture_recognizer = GestureRecognizer(
-                swipe_threshold=0.1,
-                click_threshold=0.05,
-                gesture_hold_time=0.3
+                swipe_threshold=0.03,  # Further reduced threshold for more sensitive swipe detection
+                click_threshold=0.02,  # Further reduced threshold for more sensitive click detection
+                gesture_hold_time=0.05  # Minimal hold time for immediate recognition
             )
             self.logger.info("Gesture recognizer initialized")
             
@@ -125,19 +125,12 @@ class AirCanvas:
         # Get the gesture mapper
         gesture_mapper = self.browser_controller.gesture_mapper
         
-        # Custom mappings for demo pages
+        # Core gesture mappings only
         custom_mappings = {
-            'point': 'navigate_dashboard',
-            'click': 'toggle_menu',
-            'two_finger_point': 'zoom_chart',
-            'swipe_left': 'next_page',
-            'swipe_right': 'prev_page',
-            'swipe_up': 'scroll_up',
-            'swipe_down': 'scroll_down',
-            'fist': 'pause_gestures',
-            'open_palm': 'resume_gestures',
-            'thumbs_up': 'navigate_home',
-            'thumbs_down': 'close_modal'
+            'swipe_left': 'next_page',      # 左滑：下一页
+            'swipe_right': 'prev_page',     # 右滑：上一页
+            'swipe_up': 'scroll_up',        # 上滑：向上滚动
+            'swipe_down': 'scroll_down'     # 下滑：向下滚动
         }
         
         # Apply custom mappings
@@ -164,11 +157,12 @@ class AirCanvas:
             self.logger.error(f"Failed to open camera {self.camera_index}")
             return
         
-        # Set camera properties for better performance
+        # Set camera properties for better performance and responsiveness
         cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
         cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
-        cap.set(cv2.CAP_PROP_FPS, 30)
+        cap.set(cv2.CAP_PROP_FPS, 60)  # Increased FPS for better responsiveness
         cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)  # Reduce buffer size for lower latency
+        cap.set(cv2.CAP_PROP_AUTOFOCUS, 0)  # Disable autofocus for more consistent performance
         
         self.logger.info("Starting AirCanvas main loop...")
         self.is_running = True
@@ -208,6 +202,19 @@ class AirCanvas:
                         self._process_gesture(gesture)
                         self.current_gesture = gesture
                         self.last_gesture_time = current_time
+                        
+                        # Reset gesture state for continuous detection
+                        if self.gesture_recognizer:
+                            self.gesture_recognizer.reset()
+                    
+                    # Also process gesture if it's a swipe and we haven't processed it recently
+                    elif (gesture in [GestureType.SWIPE_LEFT, GestureType.SWIPE_RIGHT, 
+                                     GestureType.SWIPE_UP, GestureType.SWIPE_DOWN] and
+                          current_time - self.last_gesture_time > self.gesture_cooldown):
+                        
+                        self._process_gesture(gesture)
+                        self.current_gesture = gesture
+                        self.last_gesture_time = current_time
                     
                     # Draw gesture information on frame
                     self._draw_gesture_info(annotated_frame, gesture, landmarks)
@@ -232,8 +239,6 @@ class AirCanvas:
                     break
                 elif key == ord('r'):  # Reset
                     self._reset_gesture_state()
-                elif key == ord('p'):  # Pause/Resume
-                    self._toggle_pause()
                 
         except KeyboardInterrupt:
             self.logger.info("Received keyboard interrupt")
@@ -307,13 +312,6 @@ class AirCanvas:
         self.current_gesture = GestureType.NONE
         self.logger.info("Gesture state reset")
     
-    def _toggle_pause(self):
-        """Toggle pause/resume state."""
-        if self.browser_controller:
-            if self.browser_controller.is_paused:
-                self.browser_controller.execute_gesture_action('resume_gestures')
-            else:
-                self.browser_controller.execute_gesture_action('pause_gestures')
     
     def _cleanup(self, cap):
         """Cleanup resources."""
