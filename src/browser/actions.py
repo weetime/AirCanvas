@@ -35,28 +35,28 @@ class ActionRegistry:
     def _setup_default_actions(self):
         """Setup default action configurations - only core gestures."""
         default_actions = {
-            # Core page navigation - reduced delays for better responsiveness
+            # Core page navigation - balanced delays for stable responsiveness
             "next_page": ActionConfig(
                 action_type=ActionType.CLICK,
                 target=".next-page, [data-action='next']",
-                delay=0.05  # Reduced delay
+                delay=0.1  # Balanced delay
             ),
             "prev_page": ActionConfig(
                 action_type=ActionType.CLICK,
                 target=".prev-page, [data-action='prev']",
-                delay=0.05  # Reduced delay
+                delay=0.1  # Balanced delay
             ),
             
-            # Core scrolling actions - reduced delays for better responsiveness
+            # Core scrolling actions - balanced delays for stable responsiveness
             "scroll_up": ActionConfig(
                 action_type=ActionType.SCROLL_UP,
                 parameters={"amount": 500},
-                delay=0.02  # Minimal delay
+                delay=0.05  # Balanced delay
             ),
             "scroll_down": ActionConfig(
                 action_type=ActionType.SCROLL_DOWN,
                 parameters={"amount": 500},
-                delay=0.02  # Minimal delay
+                delay=0.05  # Balanced delay
             )
         }
         

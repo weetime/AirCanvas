@@ -45,7 +45,7 @@ class AirCanvas:
         # State tracking
         self.is_running = False
         self.last_gesture_time = 0
-        self.gesture_cooldown = 0.1  # Minimal cooldown for maximum responsiveness
+        self.gesture_cooldown = 0.5  # Balanced cooldown for stable responsiveness
         self.current_gesture = GestureType.NONE
         
         # Setup logging
@@ -78,20 +78,20 @@ class AirCanvas:
         try:
             self.logger.info("Initializing AirCanvas...")
             
-            # Initialize hand detector with optimized parameters
+            # Initialize hand detector with balanced parameters
             self.hand_detector = HandDetector(
                 static_image_mode=False,
                 max_num_hands=1,
-                min_detection_confidence=0.6,  # Reduced for more sensitive detection
-                min_tracking_confidence=0.4   # Reduced for more sensitive tracking
+                min_detection_confidence=0.65,  # Balanced for stable detection
+                min_tracking_confidence=0.45   # Balanced for stable tracking
             )
             self.logger.info("Hand detector initialized")
             
-            # Initialize gesture recognizer with optimized parameters for better sensitivity
+            # Initialize gesture recognizer with balanced parameters
             self.gesture_recognizer = GestureRecognizer(
-                swipe_threshold=0.03,  # Further reduced threshold for more sensitive swipe detection
-                click_threshold=0.02,  # Further reduced threshold for more sensitive click detection
-                gesture_hold_time=0.05  # Minimal hold time for immediate recognition
+                swipe_threshold=0.06,  # Balanced threshold for stable swipe detection
+                click_threshold=0.04,  # Balanced threshold for stable click detection
+                gesture_hold_time=0.15  # Balanced hold time for reliable recognition
             )
             self.logger.info("Gesture recognizer initialized")
             
@@ -157,12 +157,12 @@ class AirCanvas:
             self.logger.error(f"Failed to open camera {self.camera_index}")
             return
         
-        # Set camera properties for better performance and responsiveness
+        # Set camera properties for balanced performance
         cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
         cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
-        cap.set(cv2.CAP_PROP_FPS, 60)  # Increased FPS for better responsiveness
-        cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)  # Reduce buffer size for lower latency
-        cap.set(cv2.CAP_PROP_AUTOFOCUS, 0)  # Disable autofocus for more consistent performance
+        cap.set(cv2.CAP_PROP_FPS, 45)  # Balanced FPS for stable responsiveness
+        cap.set(cv2.CAP_PROP_BUFFERSIZE, 2)  # Slightly increased buffer for stability
+        cap.set(cv2.CAP_PROP_AUTOFOCUS, 0)  # Disable autofocus for consistent performance
         
         self.logger.info("Starting AirCanvas main loop...")
         self.is_running = True
